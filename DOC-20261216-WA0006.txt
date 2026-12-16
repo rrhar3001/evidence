@@ -1,0 +1,64 @@
+URL: https://onemobilebyonmtls.nisp.id/byonu1/user/v2/initialize
+Method: POST
+Protocol: h2
+Status: Complete
+Response: 200 
+SSL: Yes
+
+Request time: Wed Dec 16 10:47:09 GMT+07:00 2026
+Response time: Wed Dec 16 10:47:10 GMT+07:00 2026
+Duration: 495 ms
+
+Request size: 77 B
+Response size: 230 B
+Total size: 307 B
+
+---------- Request ----------
+
+User-Agent: Byon-uatVendor/4.63.0 (com.ocbcnisp.byon.uat.vendor; build:2026112001; Android SDK 36) okhttp/4.12.0
+Accept-Language: EN
+X-OCBCNISP-OMNI-CHANNEL: BYON
+X-OCBC-Platform: Android
+X-OCBC-Version: 4.63.0
+
+{
+  "appPlatform": "ANDROID",
+  "appVersion": "4.63.0",
+  "deviceId": "a1e9f3149a165d8d"
+}
+
+---------- Response ----------
+
+date: Wed, 16 Dec 2026 03:47:06 GMT
+server: istio-envoy
+access-control-allow-origin: *
+access-control-allow-methods: POST, GET, OPTIONS, DELETE, PUT
+access-control-max-age: 1000
+access-control-allow-headers: x-requested-with, Content-Type, origin, authorization, accept, client-security-token
+x-gravitee-transaction-id: 7529913d-8d6a-4ca0-a991-3d8d6abca0c8
+cache-control: no-cache, no-store, max-age=0, must-revalidate
+pragma: no-cache
+expires: 0
+x-content-type-options: nosniff
+x-frame-options: DENY
+x-xss-protection: 0
+content-security-policy: script-src 'self'
+content-type: application/json
+x-envoy-upstream-service-time: 442
+referrer-policy: no-referrer-when-downgrade
+vary: Accept-Encoding
+x-ff: 140.213.129.86, 107.154.59.3,10.111.10.222,10.33.2.1
+set-cookie: x-ff=140.213.129.86, 107.154.59.3,10.111.10.222,10.33.2.1; path=/; HttpOnly
+set-cookie: 784052d06cb55b682d03337af2e8fb0d=f0f0e1338a2c0f202268e69126af15d6; path=/; HttpOnly
+set-cookie: visid_incap_2931643=BMWGmjieQQCV78O2N3NOdb0JImsAAAAAQUIPAAAAAABFUqbJ8mEsw3CepxXGnr54; expires=Wed, 15 Dec 2027 15:27:43 GMT; HttpOnly; path=/; Domain=.nisp.id; Secure; SameSite=None
+set-cookie: incap_ses_1741_2931643=uswpJyi2x2iRtBg8CkcpGL4JImsAAAAA6oW2LGLgKlDboAy//c2woQ==; path=/; Domain=.nisp.id; Secure; SameSite=None
+strict-transport-security: max-age=31536000
+x-cdn: Imperva
+x-iinfo: 8-30918189-30918226 NNYN CT(2 9 0) RT(1797392830514 177) q(0 0 0 3) r(5 5) U6
+
+{
+  "responseDescription": "Recheck the user ID or password that you input. If you input incorrect login data 3 times, your account will be blocked.",
+  "responseTitle": "Incorrect Login Data",
+  "language": "EN",
+  "response_code": "LOGIN06006"
+}
